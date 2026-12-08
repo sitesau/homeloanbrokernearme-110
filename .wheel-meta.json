@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1140,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernearme-110",
+  "project": "home-loan-brokers-australia-common-mistakes-0ffc57f9b201c113575",
+  "parent_t1_ref": "homeloanbrokernearme-154",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernearme.com.au",
+  "primary_kw": "home loan brokers australia common mistakes",
+  "intended_url": "https://aumedia.neocities.org/home-loan-brokers-australia-common-mistakes-0ffc57f9b201c113575/",
+  "tier": "T2",
+  "writeback_nonce": "7b3226894f7330b4",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/homeloanbrokernearme-154/",
+      "anchor": "https://sitesau.github.io/homeloanbrokernearme-154/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
